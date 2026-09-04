@@ -14,7 +14,7 @@
   <br>
   <br>
   <div>
-    👀 For now i'm looking for sponsorship for My personal projects<br>
+    👀 For now I'm looking for sponsorship for My personal projects<br>
     so You can hire me as a game developer (Godot)<br>
     payment per hour<br>
   </div>
@@ -25,7 +25,9 @@
   </div>
   <button class = 'heart'> <img src = heart_sketch.png dragable='true'> </button>
 
-  
+  <?php
+    echo " some text on php. Today is " . date('T') . ". ";
+  ?>
 
   
 </body>
