@@ -24,10 +24,7 @@
     I'm using Godot engine for game developing (no other engines)
   </div>
   <button class = 'heart'> <img src = heart_sketch.png dragable='true'> </button>
-
-  <?php
-    echo " some text on php. Today is " . date('T') . ". ";
-  ?>
+  
 
   
 </body>
