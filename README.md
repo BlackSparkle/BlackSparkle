@@ -3,7 +3,7 @@
 <head>
   <meta name="p:domain_verify" content="78f9789686453353ca45431a342033e5"/>
   <style>
-    body{
+    body {
       background-color: black;
       }
   </style>
