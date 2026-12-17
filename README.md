@@ -26,6 +26,11 @@
   </div>
   <button class = 'heart'> <img src = heart_sketch.png dragable='true'> </button>
   
+  <div>
+    <img src = victory.png>
+  </div>
+  
+  
 </html>
   
 </body>
