@@ -27,7 +27,7 @@
   <button class = 'heart'> <img src = heart_sketch.png dragable='true'> </button>
   
   <div>
-    <img src = victory.png>
+    <img src = victory.png class="w3-image w3-round-large">
   </div>
   
   
